@@ -73,7 +73,7 @@ function Header() {
           )} */}
           {viewResume && (
             <li>
-              <a href="https://drive.google.com/file/d/1g3P6UJ9VsCKDU7vkl1HX1AFeb2NtGf1M/view" target="_blank">Resume</a>
+              <a href="https://drive.google.com/file/d/1i0fPiytJ5_ILnyD9pM2oUhVw_ljlPKtJ/view" target="_blank">Resume</a>
             </li>
           )}
           <li>

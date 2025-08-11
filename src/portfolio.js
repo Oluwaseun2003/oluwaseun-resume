@@ -20,24 +20,24 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Dandave ",
-  title: "Hi all, I'm David Daniel",
+  username: "Oluwaseun ",
+  title: "Hi all, I'm Oluwaseun Oluwafemi",
   subTitle: emoji(
-    " A passionate Full Stack Software Developer 🚀 with extensive experience in building dynamic web applications using JavaScript, React, Next.js, Node.js, and Java. Skilled in creating robust and scalable solutions with a keen eye for detail and a love for innovative technologies"),
+    " A passionate Software Engineer 🚀 with extensive experience in building dynamic web applications using JavaScript, TypeScript, React, Next.js, Node.js, Java, and SpringBoot. Skilled in creating robust and scalable solutions with a keen eye for detail and a love for innovative technologies"),
   resumeLink:
-    "https://drive.google.com/file/d/1g3P6UJ9VsCKDU7vkl1HX1AFeb2NtGf1M/view", // Set to empty to hide the button
+    "https://drive.google.com/file/d/1i0fPiytJ5_ILnyD9pM2oUhVw_ljlPKtJ/view?usp=sharing", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/danndav",
-  linkedin: "https://www.linkedin.com/in/daniel-imodoye-david/",
-  gmail: "danielimodoye@gmail.com",
-  gitlab: "https://gitlab.com/danndavee",
-  medium: "https://medium.com/@danielimodoye",
-  stackoverflow: "https://stackoverflow.com/users/8332105/dandave",
+  github: "https://github.com/Oluwaseun2003",
+  linkedin: "www.linkedin.com/in/oluwaseunoluwafemi/",
+  gmail: "oluwafemioluwaseun421@gmail.com",
+  // gitlab: "https://gitlab.com/OluwaseunFemi",
+  // medium: "https://medium.com/@OluwaseunOliuwafemi",
+  // stackoverflow: "https://stackoverflow.com/users/8332345/OluwaseunFemi",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
   display: true // Set true to display this section, defaults to false
@@ -47,15 +47,25 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I do",
-  subTitle: "",//An enthusiastic Full Stack Developer with a strong desire to explore and master diverse tech stacks, continually expanding expertise and embracing new challenges in the ever-evolving world of technology",
+  subTitle: "", // An enthusiastic Full Stack Developer with a strong desire to explore and master diverse tech stacks, continually expanding expertise and embracing new challenges in the ever-evolving world of technology
   skills: [
     emoji("⚡ Develop highly interactive Front end / User Interfaces for your web and mobile applications"),
     emoji("⚡ Build and maintain scalable back-end systems using NodeJS, Java, and other frameworks"),
     emoji("⚡ Develop and integrate RESTful APIs for seamless front-end and back-end communication"),
     emoji("⚡ Implement robust security measures and authentication processes"),
     emoji("⚡ Optimize application performance and enhance user experience"),
-    emoji("⚡ Stay updated with the latest industry trends and emerging technologies")
+    emoji("⚡ Stay updated with the latest industry trends and emerging technologies"),
+    emoji("⚡ Manage cloud infrastructure using AWS, Azure, or GCP"),
+    emoji("⚡ Deploy, monitor, and maintain applications using Docker and Kubernetes"),
+    emoji("⚡ Implement CI/CD pipelines with tools like Jenkins, GitHub Actions, or GitLab CI"),
+    emoji("⚡ Use Infrastructure as Code (IaC) tools such as Terraform for automated provisioning"),
+    emoji("⚡ Monitor system performance and ensure high availability using Prometheus, Grafana, or similar tools"),
+    emoji("⚡ Contributed to MTN Uganda’s Madapi project, developing and deploying telecom APIs with Java Spring Boot, Docker, Kubernetes, and PostgreSQL"),
+    emoji("⚡ Played a key role in the MTN Uganda migration project, successfully migrating large-scale enterprise microservices from OpenShift OKD 3 to OKD 4"),
+    emoji("⚡ Implemented GitOps practices using ArgoCD for automated deployments and continuous delivery across Kubernetes environments")
   ],
+
+
   /* Make Sure to include correct Font Awesome Classname to view your icon
 https://fontawesome.com/icons?d=gallery */
 
@@ -101,8 +111,8 @@ https://fontawesome.com/icons?d=gallery */
       fontAwesomeClassname: "fab fa-aws"
     },
     {
-      skillName: "firebase",
-      fontAwesomeClassname: "fas fa-fire"
+      skillName: "java",
+      fontAwesomeClassname: "fab fa-java"
     },
     {
       skillName: "python",
@@ -111,9 +121,22 @@ https://fontawesome.com/icons?d=gallery */
     {
       skillName: "docker",
       fontAwesomeClassname: "fab fa-docker"
+    },
+    {
+      skillName: "Containerization",
+      fontAwesomeClassname: "fas fa-boxes"
+    },
+    {
+      skillName: "Kubernetes",
+      fontAwesomeClassname: "fab fa-kubernetes"
+    },
+    {
+      skillName: "OKD",
+      fontAwesomeClassname: "fab fa-redhat"
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: true
+ // Set false to hide this section, defaults to true
 };
 
 // Education Section
@@ -122,11 +145,11 @@ const educationInfo = {
   display: true, // Set false to hide this section, defaults to true
   schools: [
     {
-      schoolName: "IU International University of Applied Sciences",
-      logo: require("./assets/images/iu.webp"), // Make sure to have the correct logo image path
+      schoolName: "Covenant University",
+      logo: require("./assets/images/covenant.jpeg"), // Make sure to have the correct logo image path
       subHeader: "Bachelor of Science in Computer Science",
-      duration: "October 2024 - July 2027",
-      desc: "Focused on software development, data structures, algorithms, and database management.",
+      duration: "September 2024 - July 2028",
+      desc: "Focused on software development, data structures, algorithms, database management, machine learning, and Artificial Intelligence",
       descBullets: [
       ]
     },
@@ -134,12 +157,12 @@ const educationInfo = {
       schoolName: "Yaba College of Technology",
       logo: require("./assets/images/Yabatech.png"), // Make sure to have the correct logo image path
       subHeader: "Bachelor of Science in Computer Science",
-      duration: "September 2014 - August 2017",
+      duration: "July 2022 - March 2024",
       desc: "Developed a strong foundation in computer science principles, programming, and software engineering. Engaged in projects involving mobile application development and cloud computing.",
       descBullets: [
-        // "Achieved high marks in coursework, focusing on Java and web technologies.",
-        // "Conducted research on network security protocols and presented findings at a local tech conference.",
-        // "Actively participated in the Computer Science Club, organizing workshops and events."
+        "Achieved high marks in coursework, focusing on Java and web technologies.",
+        "Conducted research on network security protocols and presented findings at a local tech conference.",
+        "Actively participated in the Computer Science Club, organizing workshops and events."
       ]
     }
   ]
@@ -172,66 +195,45 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "Software Engineer",
+      role: "Platform Engineer",
       company: "Atos (MTN)",
       companylogo: require("./assets/images/atos.jpeg"),
-      date: "Sep. 2023 – Present",
-      desc: "Engaged in resolving production and pre-production issues and involved in DevOps and Agile operations.",
+      date: "Nov. 2024 – Present",
+      desc: "Managed containerized application deployments using OpenShift OKD and Kubernetes, ensuring scalability and high availability.",
       descBullets: [
-        "Investigated and resolved production and pre-production issues reported on API microservices through ServiceNow and Jira platforms.",
-        " issues to respective owners, ensuring prompt resolution.",
+        "Automated deployment pipelines and monitored infrastructure health to support seamless CI/CD process.",
+        "Implemented GitOps practices using ArgoCD for automated deployments and continuous delivery across Kubernetes environments.",
+      ]
+    },
+    {
+      role: "Software Engineer",
+      company: "Septa Softwares",
+      companylogo: require("./assets/images/seppta.jpg"),
+      date: "March. 2023 – Present",
+      desc: "Collaborate with an agile team to develop multiple projects focusing on backend technologies.",
+      descBullets: [
+        "Designed and implemented robust backend solutions using Java, Spring Boot, TypeScript, and NodeJS"
       ]
     },
     {
       role: "Fullstack Engineer",
-      company: "E-settlement Limited",
-      companylogo: require("./assets/images/e-settlement.jpeg"),
-      date: "Oct. 2018 – Aug. 2023",
-      desc: "Led development projects and optimized front-end and back-end systems to enhance performance and cost efficiency.",
-      descBullets: [
-        "Developed and supported Agency Banking applications."
-      ]
-    },
-    {
-      role: "Software Engineer - Team Lead",
-      company: "Profitall",
-      companylogo: require("./assets/images/Profitall Logo.png"),
-      date: "May. 2021 – Present",
-      desc: "Led development of a marketplace platform and a white-labeling solution, while integrating payment gateways and mentoring team members.",
+      company: "OneFlaretech Solutions",
+      companylogo: require("./assets/images/onefl.jpeg"),
+      date: "March. 2024 – Oct. 2024",
+      desc: "Developed and maintained web and desktop applications for sales and point of sales (POS) system.",
       descBullets: [
         "Successfully integrated payment gateway solutions and implemented a wallet system.",
       ]
     },
     {
-      role: "Senior Software Engineer - Contract",
-      company: "Creditchek",
-      companylogo: require("./assets/images/CreditChek Logo.png"),
+      role: "Frontend Engineer",
+      company: "Eisoft Limited",
+      companylogo: require("./assets/images/Eisoft-Logo.png"),
       date: "Jan. 2021 – Feb. 2022",
-      desc: "Focused on integrating financial data and enhancing product offerings through seamless integration of technologies and optimization of data processing.",
+      desc: "Created and optimized dashboard web applications to meet customer requirements.",
       descBullets: [
-        "Integrated Mono and Flutterwave to streamline financial data access and secure payments.",
-        "Engineered real-time transaction retrieval capabilities by integrating Node.js with Apache Kafka.",
-      ]
-    },
-    {
-      role: "Software Engineer - Contract",
-      company: "Bluecode Limited",
-      companylogo: require("./assets/images/blucode.jpeg"),
-      date: "Oct. 2021 – Mar. 2022",
-      desc: "Developed an MMT solution for merchant management, collaborating closely with a small team to deliver efficient solutions.",
-      descBullets: [
-        "Developed an MMT solution to enable acquirers to effectively manage their merchants using Java (Spring Boot) and Thymeleaf.",
-        "Collaborated closely with a small team to deliver efficient and innovative solutions."
-      ]
-    },
-    {
-      role: "Fullstack Engineer",
-      company: "Andela",
-      companylogo: require("./assets/images/andela.png"),
-      date: "Jun. 2020 – Nov. 2020",
-      desc: "Contributed to the development of BarefootNomad software, focusing on REST API design and implementation with high code test coverage.",
-      descBullets: [
-        "Contributed to the development of BarefootNomad software at Andela, focusing on creating user-friendly global travel and accommodation solutions.",
+        "Implemented best web design and development practices to enhance user experience and functionality.",
+        "Collaborated with cross-functional teams to deliver high-quality products on time.",
       ]
     }
   ]
@@ -251,47 +253,47 @@ const bigProjects = {
   subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
   projects: [
     {
-      image: require("./assets/images/yeppayPic.png"),
-      projectName: "Yep Pay",
-      projectDesc: "A complete payment platform, designed & engineered for growth",
+      image: require("./assets/images/brandz.png"),
+      projectName: "The Brandz & Mindz",
+      projectDesc: "The Brandz & Mindz is a creative agency specializing in transforming imaginative concepts into powerful brands through strategic branding, high-impact designs, and precise print execution",
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://app.yeppay.io"
+          url: "https://thebrandzandmindz.com/"
         }
         //  you can add extra buttons here.
       ]
     },
     {
-      image: require("./assets/images/eslPic.png"),
-      projectName: "ESL- E-settlement limited",
-      projectDesc: "Serving unbanked and underserved communities with banking hall services and facilities.",
+      image: require("./assets/images/sep.png"),
+      projectName: "Septa Softwares",
+      projectDesc: "Septa Software is a technology company focused on delivering innovative products, services, and solutions. It specializes in mobile and web app development, digital transformation services, and offers Septa Academy, a platform for tech career training with flexible learning and expert mentorship.",
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://main--stellar-kringle-1a9b99.netlify.app/"
+          url: "https://www.septasoftware.com/"
         }
       ]
     },
     {
-      image: require("./assets/images/contentionaryPic.png"),
+      image: require("./assets/images/eisoft.png"),
       projectName: "Contentionary",
-      projectDesc: "A dashboard system to control student exams",
+      projectDesc: "Eisoft Limited is a custom software design and development company that creates user-friendly, scalable websites, web apps, and mobile applications (Android and iOS).",
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://contentionary.com/"
+          url: "https://eisoftlimited.com/"
         }
       ]
     },
     {
-      image: require("./assets/images/yepwebsitePic.png"),
-      projectName: "Yep Website",
-      projectDesc: "When it comes to money, you can do it all with Yep!Banking, Payments, Bills, Loans, Savings, Investments, Remittance? Yep!",
+      image: require("./assets/images/yct.png"),
+      projectName: "Yabatech Student Portal",
+      projectDesc: "Built a new dashboard for both student and teacher to manage their academics activities, exam allocation, payments, and much more.",
       footerLink: [
         {
-          name: "Visit Website",
-          url: "https://www.getyep.co/"
+          name: "Visit Dasboard",
+          url: "https://yct-project.vercel.app/"
         }
       ]
     }
@@ -429,8 +431,8 @@ const contactInfo = {
   title: emoji("Contact Me ☎️"),
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+234 9011895431",
-  email_address: "danielimodoye@gmail.com"
+  number: "+234 7026792904",
+  email_address: "oluwafemioluwaseun421@gmail.com"
 };
 
 // Twitter Section
